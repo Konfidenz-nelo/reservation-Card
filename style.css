@@ -1,0 +1,177 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ccc;
+}
+
+h1 {
+    color: var(--red);
+    font-size: bold;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+:root {
+    --red: #d81e3e;
+    --yellow: #f4d40f;
+   --dark-text: #1a1a1a;
+}
+
+.cards {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 26px 30px;
+    color: #fff;
+    height: 250px;
+    min-width: 300px;
+    border-radius: 15px;
+    background-size: contain;
+    background-position: center;
+    position: relative;
+    flex: 1 1 420px;
+}
+
+.chickenStake {
+    background-image: url(images/CHICKEN\ STAKE.avif);
+}
+
+.fruitJuice {
+    background-image: url(images/three-different-colored-drinks-with-fruit-and-berries-free-photo.jpg);
+}
+
+.card h2 {
+    margin: 8px 0;
+    font-size: 2.2em;
+    font-weight: 800;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 0.85em;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.price-tag {
+    position: absolute;
+    left: 25px;
+    bottom: -30px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: var(--yellow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.amount {
+    color: green;
+    font-size: 1.9em;
+    font-weight: bold;
+}
+
+.per {
+    color: #1a1a1a;
+    font-size: 0.7em;
+    font-weight: 900;
+    margin-top: 4px;
+}
+
+.Reserve {
+    background-color: var(--red);
+    border-radius: 16px;
+    padding: 46px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    color: #fff;
+}
+
+.reserveTitle {
+    flex: 0 0 260px;
+}
+
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2em;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.reserveform {
+    flex: 1 1 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 14px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9em;
+    color: #444;
+    outline: none;
+}
+
+input ::placeholder {
+    color: #888;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.form-action {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.reservebtn {
+    background-color: var(--yellow);
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 900;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.9em;
+    color: #1a1a1a;
+    cursor: pointer;
+}
+
+.reservebtn:hover {
+    background-color: #c2ae1a;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .card {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+
+
+
